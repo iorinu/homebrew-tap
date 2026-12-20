@@ -1,22 +1,22 @@
 class Termrain < Formula
   desc "Terminal weather forecast and rain radar TUI (JMA + Open-Meteo, Kitty graphics)"
   homepage "https://github.com/iorinu/termrain"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iorinu/termrain/releases/download/v0.5.1/termrain-v0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "e518299f7302590255b1436d206c945be1b9a49697e393142c506ca45b66fdb2"
+      url "https://github.com/iorinu/termrain/releases/download/v0.5.2/termrain-v0.5.2-aarch64-apple-darwin.tar.gz"
+      sha256 "ba364eee7d68cafb782122591f4efde82cce39f69b804b737029344965bed9aa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iorinu/termrain/releases/download/v0.5.1/termrain-v0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "10637168798dc4df9eb62475da9e1135c5802c23e44eb87fbdde34c494bbb306"
+      url "https://github.com/iorinu/termrain/releases/download/v0.5.2/termrain-v0.5.2-x86_64-apple-darwin.tar.gz"
+      sha256 "2dd3aa224335e8914be172c70fac8abb17e52e9dc1c069ccd4a4cbdf86f14da6"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/iorinu/termrain/releases/download/v0.5.1/termrain-v0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "48efb4e6567cd4005d9709905afbe74cf164ee2d36d66dddc106f1b285c9c1f0"
+    url "https://github.com/iorinu/termrain/releases/download/v0.5.2/termrain-v0.5.2-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "cbcad0846b2ed5b6014f492da568702937782f57a99b3aff2ea1b031ea0ab423"
   end
 
   def install
